@@ -38,13 +38,13 @@ Built security-monitoring workflows incorporating endpoint telemetry, threat int
 
 Configured an Elastic Stack environment for centralized security-event ingestion, monitoring, and analysis.
 
-### 🎫 [ServiceNow ITSM](https://github.com/diegov-cyb/servicenow-itsm-incident-management)
-
-Practiced IT service-management workflows involving incident and request management using ServiceNow.
-
 ### 🔐 [Okta IAM Lab](https://github.com/diegov-cyb/okta-iam-lab)
 
 Implemented a centralized identity management environment with Okta, including MFA enforcement, group-based access control, OIDC application integration, and IdP-initiated login.
+
+### 🎫 [ServiceNow ITSM](https://github.com/diegov-cyb/servicenow-itsm-incident-management)
+
+Practiced IT service-management workflows involving incident and request management using ServiceNow.
 
 ---
 
