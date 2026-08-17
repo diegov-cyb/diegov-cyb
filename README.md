@@ -46,10 +46,6 @@ Practiced IT service-management workflows involving incident and request managem
 
 Implemented a centralized identity management environment with Okta, including MFA enforcement, group-based access control, OIDC application integration, and IdP-initiated login.
 
-### 🖥 [PC Build & Troubleshooting](https://github.com/diegov-cyb/pc-build-assembly-troubleshooting)
-
-Documented the assembly, configuration, troubleshooting, BIOS/UEFI setup, hardware installation, and optimization of a custom desktop system.
-
 ---
 
 ## 🧰 Technical Skills
