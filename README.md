@@ -12,7 +12,7 @@ My goal is to continue developing practical experience across IT infrastructure 
 
 ## 🛡️ Featured Projects
 
-### 🔵 Blue Team Home Lab 
+### 🔵 [Blue Team Home Lab](https://github.com/diegov-cyb/Blue-Team-Home-Lab) 
 
 Built a segmented enterprise-style security lab using Proxmox, pfSense, Active Directory, Windows Server, Linux, and Wazuh. 
 - Configured VLAN-based network segmentation for management, clients, and servers
@@ -22,27 +22,27 @@ Built a segmented enterprise-style security lab using Proxmox, pfSense, Active D
 - Validated security events, endpoint telemetry, and network isolation
 - Documented architecture, configuration, testing, and troubleshooting
 
-### 🔍 Vulnerability Management
+### 🔍 [Vulnerability Management](https://github.com/diegov-cyb/greenbone-openvas-vulnerability-scanning)
 
 **Greenbone / OpenVAS Vulnerability Scanning**
 
 Configured vulnerability scanning to identify and analyze security weaknesses and prioritize findings using CVSS-based severity scoring.
 
-### 🚨 Security Monitoring
+### 🚨 [Security Monitoring](https://github.com/diegov-cyb/wazuh-alienvault-otx-kibana-monitoring-lab)
 
 **Wazuh • AlienVault OTX • Kibana**
 
 Built security-monitoring workflows incorporating endpoint telemetry, threat intelligence, alerting, and dashboard analysis.
 
-### 📊 Elastic Stack SIEM
+### 📊 [Elastic Stack SIEM](https://github.com/diegov-cyb/elastic-stack-siem-lab)
 
 Configured an Elastic Stack environment for centralized security-event ingestion, monitoring, and analysis.
 
-### 🎫 ServiceNow ITSM
+### 🎫 [ServiceNow ITSM](https://github.com/diegov-cyb/servicenow-itsm-incident-management)
 
 Practiced IT service-management workflows involving incident and request management using ServiceNow.
 
-### 🖥 PC Build & Troubleshooting
+### 🖥 [PC Build & Troubleshooting](https://github.com/diegov-cyb/pc-build-assembly-troubleshooting)
 
 Documented the assembly, configuration, troubleshooting, BIOS/UEFI setup, hardware installation, and optimization of a custom desktop system.
 
